@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#060c13">
+  <title>Scrap Artist · Two Knocks</title>
+  <meta name="description" content="Petrel missed her check-in at Aries. Commander Kade knows who had the watch. Watch Two Knocks, the Scrap Artist teaser.">
+  <link rel="canonical" href="https://barknard.github.io/scrap-artist-play/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Scrap Artist">
+  <meta property="og:title" content="Scrap Artist · Two Knocks">
+  <meta property="og:description" content="“One knock back means someone’s alive.” Watch the cinematic teaser.">
+  <meta property="og:url" content="https://barknard.github.io/scrap-artist-play/">
+  <meta property="og:image" content="https://barknard.github.io/scrap-artist-play/film/social.jpg">
+  <meta property="og:image:alt" content="Scrap Artist · Two Knocks">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="film/poster.jpg" as="image" fetchpriority="high">
+  <style>
+    :root {
+      color-scheme:dark;
+      --ink:#060c13;
+      --white:#fff7e8;
+      --amber:#ffbd62;
+      --ice:#a1e7f2;
+      --line:#9acbd535;
+      --side:max(6vw, (100vw - 1540px) / 2, env(safe-area-inset-left), env(safe-area-inset-right));
+      --mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+    }
+    * { box-sizing:border-box }
+    body { margin:0; background:var(--ink); color:var(--white); font:1rem/1.5 "Segoe UI",system-ui,sans-serif }
+    h1,h2,p,figure,blockquote { margin:0 }
+    button,a { font:inherit; color:inherit; touch-action:manipulation; -webkit-tap-highlight-color:transparent }
+    a { text-decoration:none }
+    button { border:0; padding:0; background:none; cursor:pointer }
+    :focus-visible { outline:3px solid white; outline-offset:5px }
+    [hidden] { display:none !important }
+    svg { display:block; flex:none; fill:currentColor }
+    .label { font:700 .78rem/1.4 var(--mono); text-transform:uppercase; letter-spacing:.14em }
+    .link { display:inline-flex; align-items:center; justify-content:center; gap:.65rem; min-height:44px; font-weight:600 }
+    .link svg { width:17px; height:17px; fill:none; stroke:currentColor; stroke-width:1.7 }
+    .link:hover { color:var(--amber); text-decoration:underline; text-underline-offset:5px }
+    .hero {
+      isolation:isolate; position:relative; display:grid; grid-template-rows:auto 1fr;
+      min-height:720px; min-height:clamp(680px,max(53vw,84svh),1040px);
+      padding:env(safe-area-inset-top) var(--side) 0;
+    }
+    .hero::before,.hero::after { content:""; position:absolute; inset:0; pointer-events:none }
+    .hero::before { z-index:-2; background:url("film/poster.jpg") 69% center / cover no-repeat }
+    .hero::after {
+      z-index:-1;
+      background:linear-gradient(180deg,#020811c9 0%,transparent 26%,transparent 58%,#050b13a1 86%,var(--ink) 100%),
+                 linear-gradient(90deg,#030913ec 0%,#030913a8 29%,#03091324 62%,transparent 86%);
+    }
+    .mast {
+      display:flex; justify-content:space-between; align-items:center; gap:1rem;
+      border-bottom:1px solid var(--line); min-height:clamp(78px,7vw,109px);
+    }
+    .wordmark { width:clamp(184px,20vw,294px); height:auto; filter:drop-shadow(0 2px 8px #04070b90) }
+    .mast .link { font-size:.92rem; text-shadow:0 2px 6px #030913 }
+    .mast .link svg { color:var(--amber) }
+    .sleeve { display:flex; flex-direction:column; align-items:flex-start; justify-content:flex-end; padding:6.5rem 0 clamp(3.6rem,6.7vw,7.5rem) }
+    .kicker { display:flex; align-items:center; gap:.85rem; color:var(--amber); text-shadow:0 1px 6px #02060a }
+    .keel { width:43px; height:14px; fill:currentColor }
+    h1 {
+      font:900 clamp(6.4rem,9.4vw,10.3rem)/.84 "Arial Black","Helvetica Neue",Arial,sans-serif;
+      color:var(--white); letter-spacing:-.064em; text-transform:uppercase;
+      margin: .19em 0 .24em -.047em; transform:scaleX(.88); transform-origin:left;
+      text-shadow:0 4px 22px #02060e4d;
+    }
+    h1 span { display:block }
+    .hook { text-shadow:0 1px 8px #01080e; border-left:2px solid var(--ice); padding-left:1.1rem }
+    .hook blockquote { font:italic clamp(1.3rem,1.85vw,1.85rem)/1.26 Georgia,serif; text-wrap:balance }
+    .hook figcaption { margin-top:.58rem; font-size:.71rem; letter-spacing:.11em; color:var(--ice) }
+    .actions { display:flex; align-items:center; flex-wrap:wrap; gap:.65rem 1.9rem; margin-top:2.05rem }
+    .button {
+      position:relative; min-height:58px; display:inline-flex; align-items:center; justify-content:center; gap:.84rem;
+      padding:.94rem 1.7rem; font-size:1.04rem; font-weight:720; line-height:1.25;
+      background:linear-gradient(109deg,#ffda95,#ffb357); color:#13100d;
+      border-top:1px solid #ffe5b6; border-bottom:3px solid #b87933;
+      clip-path:polygon(0 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%);
+      transition:filter .16s,transform .16s;
+    }
+    .button svg { width:20px; height:20px }
+    .button:hover { filter:brightness(1.12); transform:translateY(-2px) }
+    .button:active { transform:translateY(1px) }
+    .button:focus-visible { outline:3px solid #161e29; outline-offset:-6px }
+    .direct { font-size:.92rem; text-shadow:0 2px 6px #01080e }
+    .direct span { border-bottom:1px solid #fffbef85 }
+    .plate {
+      position:absolute; right:var(--side); bottom:clamp(3.6rem,6.7vw,7.5rem); text-align:right;
+      color:var(--ice); font-size:.69rem; letter-spacing:.16em; text-shadow:0 2px 6px var(--ink);
+    }
+    .plate b { display:block; color:var(--white); margin-bottom:.3rem; letter-spacing:.17em }
+    .plate::after {
+      content:""; display:block; width:100%; height:4px; margin-top:.7rem;
+      background:linear-gradient(90deg,transparent 0%,#9acbd571 82%,transparent 82% 85%,var(--amber) 85% 91%,transparent 91% 94%,var(--amber) 94%);
+    }
+    .hero.playing { min-height:0; background:#04070b }
+    .playing::before,.playing::after { content:none }
+    .projection { width:min(100%,calc((100svh - 185px) * 16 / 9)); min-width:min(100%,520px); margin:1.4rem auto 1rem }
+    video { width:100%; aspect-ratio:16/9; max-height:80svh; background:#000; display:block; object-fit:contain }
+    video::cue { color:white; background:#000d; font-family:Arial,sans-serif }
+    .media-links { display:flex; gap:.15rem 1.5rem; flex-wrap:wrap; padding-top:.45rem; align-items:center; font-size:.9rem }
+    .media-links strong { margin-right:auto; color:var(--ice) }
+    .media-links a { text-decoration:underline; text-underline-offset:4px; display:flex; align-items:center; min-height:44px }
+    .media-links a:hover { color:var(--amber) }
+    #problem:not(:empty) { padding-top:1rem; color:var(--amber) }
+    .invite {
+      margin:0 var(--side); border-top:1px solid var(--line); position:relative;
+      display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); gap:3.5rem 8vw;
+      padding:clamp(2.7rem,5vw,5.4rem) 0 max(4rem,env(safe-area-inset-bottom));
+    }
+    .invite::before { content:""; position:absolute; top:-1px; width:52px; border-top:2px solid var(--ice) }
+    .invite h2 { color:var(--white); font-size:clamp(1.9rem,3.3vw,3.4rem); letter-spacing:-.045em; line-height:1.1; margin-bottom:1rem }
+    .invite p { max-width:47ch; font-size:clamp(1rem,1.22vw,1.21rem); color:#c2d2dc; line-height:1.55; text-wrap:pretty }
+    .invite .label { color:var(--ice); font-size:.76rem; margin-bottom:1.1rem }
+    .invite .button { background:#ace7ee; border-color:#d4fbff #ace7ee #458494; color:#061d25; margin-bottom:1rem }
+    .invite .button svg { fill:none; stroke:currentColor; stroke-width:1.8 }
+    .invite .instructions { font-size:1rem; line-height:1.65; color:#bfccd6 }
+    .instructions strong { color:var(--white); font-weight:600 }
+    @media (max-width:900px) {
+      .hero { min-height:650px; min-height:clamp(630px,78svh,862px) }
+      .hero::before { background-position:68% center }
+      .hero::after { background:linear-gradient(180deg,#030913dd,transparent 22%,transparent 29%,#030913ab 64%,var(--ink)),linear-gradient(90deg,#030913a1,transparent 82%) }
+      .sleeve { padding-top:9rem }
+      .plate { display:none }
+      .invite { gap:2.3rem }
+    }
+    @media (max-width:680px) {
+      :root { --side:max(5.6vw,env(safe-area-inset-left),env(safe-area-inset-right)) }
+      .mast { min-height:68px; gap:.5rem }
+      .wordmark { width:clamp(152px,48vw,221px) }
+      .mast .link { font-size:.87rem; gap:.32rem }
+      .mast .link svg { width:15px }
+      .desktop { display:none }
+      /* Keep the title's unscaled width from sizing the entire cover grid. */
+      .hero { min-height:0; grid-template-columns:minmax(0,1fr) }
+      .mast,.sleeve { min-width:0 }
+      .hero::before { bottom:auto; height:clamp(338px,103vw,588px); background-position:74% 43% }
+      .hero::after {
+        background:linear-gradient(to bottom,#030913dc,transparent 24%,transparent 40%,#060c138c 67%,var(--ink) 99%) 0 0/100% clamp(338px,103vw,588px) no-repeat;
+      }
+      .sleeve { padding:clamp(10rem,44vw,17rem) 0 2.5rem }
+      .kicker { font-size:.71rem; gap:.64rem }
+      .keel { width:34px }
+      h1 { font-size:min(19vw,6.6rem); transform:none; margin-top:.25em; margin-bottom:.36em }
+      .hook { max-width:100%; padding-left:.84rem }
+      .hook blockquote { font-size:clamp(1.15rem,5vw,1.48rem); line-height:1.3 }
+      .hook figcaption { font-size:.64rem }
+      .actions { gap:.32rem 1.3rem; margin-top:1.6rem }
+      .button { min-height:55px; padding:.9rem 1.22rem; gap:.65rem; font-size:1rem }
+      .direct { font-size:.88rem; gap:.34rem }
+      .projection { margin:0 calc(-1 * var(--side)) 1rem; width:auto; min-width:0 }
+      .media-links,#problem { margin-inline:var(--side) }
+      .media-links { justify-content:space-between; column-gap:1rem }
+      .media-links strong { display:none }
+      .invite { grid-template-columns:minmax(0,1fr); gap:1.55rem; padding-top:2rem }
+      .invite .button { max-width:100%; padding-inline:.95rem }
+      .invite .label { margin-bottom:.8rem; line-height:1.6 }
+      .invite h2 { margin-bottom:.72rem }
+    }
+    @media (max-width:359px) {
+      .actions { column-gap:.8rem }
+      .button { padding-inline:1rem }
+      .invite .button { font-size:.94rem; padding-inline:.75rem }
+    }
+    @media (orientation:landscape) and (max-height:530px) {
+      .playing .mast { min-height:48px }
+      .projection { width:100%; margin:0 auto }
+      video { max-height:calc(100svh - 48px) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .button { transition:none }
+      .button:hover,.button:active { transform:none }
+    }
+    @media (forced-colors:active) { .button { clip-path:none; border:2px solid ButtonText } }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero" id="film" aria-label="Two Knocks teaser">
+      <header class="mast">
+        <svg class="wordmark" viewBox="0 0 326 28" role="img" aria-label="Scrap Artist">
+          <title>Scrap Artist</title>
+          <defs>
+            <path id="s" d="M6 0H26L22 6H7V11H21L26 16V23L21 28H0L4 22H19V17H5L0 12V5Z"/>
+            <path id="r" fill-rule="evenodd" d="M0 0H21L26 5V14L20 18L28 28H19L12 19H7V28H0ZM7 6V13H18L19 12V7L18 6Z"/>
+            <path id="a" d="M0 28L11 0H20L31 28H23L16 8L12 19H17L19 25H10L9 28Z"/>
+            <path id="t" d="M0 0H28L25 6H17V28H10V6H0Z"/>
+          </defs>
+          <use href="#s"/>
+          <path d="M35 0H56L52 6H38L37 7V21L38 22H56L52 28H35L30 23V5Z"/>
+          <use href="#r" x="59"/>
+          <use href="#a" x="89"/>
+          <path fill-rule="evenodd" d="M123 0H144L149 5V15L144 20H130V28H123ZM130 6V14H141L142 13V7L141 6Z"/>
+          <use href="#a" x="161"/>
+          <use href="#r" x="195"/>
+          <use href="#t" x="223"/>
+          <path d="M253 0H260V28H253Z"/>
+          <use href="#s" x="265"/>
+          <use href="#t" x="295"/>
+        </svg>
+        <a class="link" id="join" href="#playtest">
+          <span><span class="desktop">Windows </span>Playtest</span>
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v15m-6-6 6 6 6-6"/></svg>
+        </a>
+        <button class="link" id="close" type="button" hidden>Close film
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m3 3 14 14M3 17 17 3"/></svg>
+        </button>
+      </header>
+      <div class="sleeve" id="cover">
+        <div class="kicker label">
+          <svg class="keel" viewBox="0 0 43 14" aria-hidden="true">
+            <path d="M0 6h5l3-6h3v14H8V8H0zm14 0h10l3-6h3v14h-3V8H14zm19 0h10v2H33z"/>
+          </svg>
+          Cinematic teaser
+        </div>
+        <h1>Two <span>Knocks</span></h1>
+        <figure class="hook">
+          <blockquote>“One knock back means someone’s alive.”</blockquote>
+          <figcaption class="label">Commander Kade · First officer</figcaption>
+        </figure>
+        <div class="actions">
+          <a class="button" id="watch" href="film/two-knocks.mp4" aria-controls="viewer">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 1 19 10 4 19Z"/></svg>
+            Watch teaser
+          </a>
+          <a class="link direct" href="film/two-knocks.mp4">
+            <span>Open MP4</span>
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg>
+          </a>
+        </div>
+        <div class="plate label"><b>CNS Stormwall</b>CN-00014091</div>
+      </div>
+      <div class="projection" id="viewer" hidden>
+        <video id="teaser" controls playsinline preload="none" poster="film/poster.jpg"
+               src="film/two-knocks.mp4" aria-label="Scrap Artist · Two Knocks">
+          <track default kind="captions" label="English" srclang="en" src="film/two-knocks.vtt">
+          <a href="film/two-knocks.mp4">Watch Two Knocks as an MP4</a>
+        </video>
+        <p id="problem" role="status"></p>
+        <div class="media-links">
+          <strong class="label">Two Knocks</strong>
+          <a href="film/two-knocks.vtt" download="Two Knocks.en.vtt">English captions</a>
+          <a href="film/two-knocks.mp4">Open MP4 directly</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="invite" id="playtest" aria-labelledby="invite-title">
+      <div>
+        <div class="label">Windows x64 · By invitation</div>
+        <h2 id="invite-title">Take the helm.</h2>
+        <p>The patrol ship Petrel missed her check-in at Aries. Your first officer knows who had the watch. You command Stormwall. Bring them home.</p>
+      </div>
+      <div>
+        <a class="button" id="invite" href="https://drive.google.com/drive/folders/1YJq5nkX13lZSargfG6ORrL2VxlhFr0qv" rel="noopener noreferrer" target="_blank">
+          Open playtest in Google Drive
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg>
+        </a>
+        <p class="instructions">Sign in with the Google account that received your invite. Download the ZIP, extract the entire folder and open <strong>ScrapArtist.exe</strong>.</p>
+      </div>
+    </section>
+  </main>
+  <script>
+    const byId = id => document.getElementById(id);
+    const hero = byId('film'), viewer = byId('viewer'), teaser = byId('teaser');
+    const watch = byId('watch'), closeFilm = byId('close'), problem = byId('problem');
+    function showPlayer(open) {
+      hero.classList.toggle('playing', open);
+      byId('join').hidden = byId('cover').hidden = open;
+      closeFilm.hidden = viewer.hidden = !open;
+      problem.textContent = '';
+      if (!open) teaser.pause();
+      (open ? closeFilm : watch).focus({preventScroll:true});
+      hero.scrollIntoView({block:'start'});
+    }
+    function fallback() {
+      if (!viewer.hidden) problem.textContent = 'Select Play on the video, or open the MP4 directly.';
+    }
+    watch.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.altKey || event.shiftKey || !teaser.canPlayType('video/mp4')) return;
+      event.preventDefault();
+      showPlayer(true);
+      if (teaser.ended) teaser.currentTime = 0;
+      teaser.play().catch(fallback);
+    });
+    closeFilm.addEventListener('click', () => showPlayer(false));
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && !viewer.hidden && !document.fullscreenElement) showPlayer(false);
+    });
+    teaser.addEventListener('error', fallback);
+    teaser.addEventListener('playing', () => { problem.textContent = ''; });
+  </script>
+</body>
+</html>
