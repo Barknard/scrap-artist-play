@@ -165,6 +165,8 @@
     .invite .button svg { fill:none; stroke:currentColor; stroke-width:1.8 }
     .invite .instructions { font-size:1rem; line-height:1.65; color:#bfccd6 }
     .instructions strong { color:var(--white); font-weight:600 }
+    .instructions a { color:var(--ice); text-decoration:underline; text-underline-offset:.2em }
+    .instructions a:hover { color:var(--amber) }
     @media (max-width:900px) {
       .hero { min-height:min(100svh,clamp(630px,78svh,862px)) }
       .hero:not(.playing) #viewer::after { background:linear-gradient(180deg,#030913dd,transparent 22%,transparent 29%,#030913ab 64%,var(--ink)),linear-gradient(90deg,#030913a1,transparent 82%) }
@@ -343,11 +345,13 @@
         <p>Your first flight trials have been cut short. A crew is missing. Take command and bring them home.</p>
       </div>
       <div>
-        <a class="button" id="invite" href="https://github.com/Barknard/scrap-artist-invited/releases/latest" rel="noopener noreferrer" target="_blank">
-          Open private playtest
-          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg>
+        <a class="button" id="download" href="https://github.com/Barknard/scrap-artist-invited/releases/download/m15.5.5/Scrap-Artist-M15.5.5-Windows.zip" rel="noopener noreferrer">
+          Download Windows ZIP
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v11m-5-5 5 5 5-5M3 13v4h14v-4"/></svg>
         </a>
-        <p class="instructions">Accept your GitHub invite and sign in. Under Assets, download the Windows ZIP. Extract the entire folder and open <strong>ScrapArtist.exe</strong>.</p>
+        <p class="instructions"><strong>M15.5.5</strong> · 1.59 GB ZIP · 3.05 GB extracted<br>
+          Accept your invite and <a id="invite" href="https://github.com/Barknard/scrap-artist-invited/releases/latest" rel="noopener noreferrer" target="_blank">sign in to GitHub</a> first.
+          Extract the whole folder and open <strong>ScrapArtist.exe</strong>. Keep older builds for earlier saves.</p>
       </div>
     </section>
   </main>
