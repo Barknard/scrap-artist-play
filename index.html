@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#060c13">
   <title>Scrap Artist · Two Knocks</title>
-  <meta name="description" content="Petrel missed her check-in at Aries. Commander Kade knows who had the watch. Watch Two Knocks, the Scrap Artist teaser.">
+  <meta name="description" content="Before you cut into a hull, knock twice. How long do you wait for an answer? Watch Two Knocks, the official Scrap Artist teaser.">
   <link rel="canonical" href="https://barknard.github.io/scrap-artist-play/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Scrap Artist">
@@ -222,28 +222,29 @@
           <figcaption class="label">Commander Kade · First officer</figcaption>
         </figure>
         <div class="actions">
-          <a class="button" id="watch" href="film/two-knocks.mp4" aria-controls="viewer">
+          <a class="button" id="watch" href="film/two-knocks.mp4?v=8" aria-controls="viewer">
             <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 1 19 10 4 19Z"/></svg>
             Watch teaser
           </a>
-          <a class="link direct" href="film/two-knocks.mp4">
+          <a class="link direct" href="film/two-knocks.mp4?v=8">
             <span>Open MP4</span>
             <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg>
           </a>
         </div>
-        <div class="plate label"><b>CNS Stormwall</b>CN-00014091</div>
+        <div class="plate label"><b>Official teaser</b>01:25 · 1080p</div>
       </div>
       <div class="projection" id="viewer" hidden>
         <video id="teaser" controls playsinline preload="none" poster="film/poster.jpg"
-               src="film/two-knocks.mp4" aria-label="Scrap Artist · Two Knocks">
-          <track default kind="captions" label="English" srclang="en" src="film/two-knocks.vtt">
-          <a href="film/two-knocks.mp4">Watch Two Knocks as an MP4</a>
+               src="film/two-knocks.mp4?v=8" aria-label="Scrap Artist · Two Knocks">
+          <!-- The approved picture already includes dialogue, static and each knock. -->
+          <track kind="captions" label="English · Additional sounds" srclang="en" src="film/two-knocks-sounds.vtt?v=8">
+          <a href="film/two-knocks.mp4?v=8">Watch Two Knocks as an MP4</a>
         </video>
         <p id="problem" role="status"></p>
         <div class="media-links">
           <strong class="label">Two Knocks</strong>
-          <a href="film/two-knocks.vtt" download="Two Knocks.en.vtt">English captions</a>
-          <a href="film/two-knocks.mp4">Open MP4 directly</a>
+          <a href="film/two-knocks.vtt?v=8" download="Two Knocks.en.vtt">English captions</a>
+          <a href="film/two-knocks.mp4?v=8">Open MP4 directly</a>
         </div>
       </div>
     </section>
@@ -252,7 +253,7 @@
       <div>
         <div class="label">Windows x64 · By invitation</div>
         <h2 id="invite-title">Take the helm.</h2>
-        <p>The patrol ship Petrel missed her check-in at Aries. Your first officer knows who had the watch. You command Stormwall. Bring them home.</p>
+        <p>Your first flight trials have been cut short. A crew is missing. Take command and bring them home.</p>
       </div>
       <div>
         <a class="button" id="invite" href="https://github.com/Barknard/scrap-artist-invited/releases/latest" rel="noopener noreferrer" target="_blank">
