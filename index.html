@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#060c13">
   <title>Scrap Artist · Two Knocks</title>
-  <meta name="description" content="Before you cut into a hull, knock twice. How long do you wait for an answer? Watch Two Knocks, the official Scrap Artist teaser.">
+  <meta name="description" content="Before you cut into a hull, knock twice. Watch Two Knocks, the Scrap Artist teaser, and Radio Check, the opening cinematic for Mission 1.">
   <link rel="canonical" href="https://barknard.github.io/scrap-artist-play/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Scrap Artist">
@@ -105,7 +105,38 @@
     .media-links strong { margin-right:auto; color:var(--ice) }
     .media-links a { text-decoration:underline; text-underline-offset:4px; display:flex; align-items:center; min-height:44px }
     .media-links a:hover { color:var(--amber) }
-    #problem:not(:empty) { padding-top:1rem; color:var(--amber) }
+    .projection [role=status]:not(:empty) { padding-top:1rem; color:var(--amber) }
+    .opening { margin:0 var(--side); border-top:1px solid var(--line); position:relative }
+    .opening::before { content:""; position:absolute; top:-1px; width:52px; border-top:2px solid var(--amber) }
+    .feature {
+      display:grid; grid-template-columns:minmax(0,1.45fr) minmax(0,1fr); align-items:center;
+      gap:clamp(2rem,5vw,6rem); padding:clamp(2.5rem,5.4vw,5.9rem) 0;
+    }
+    .still { position:relative; overflow:hidden; background:#000; clip-path:polygon(0 0,100% 0,100% calc(100% - 22px),calc(100% - 22px) 100%,0 100%) }
+    .still img { display:block; width:100%; height:auto; aspect-ratio:2.1; object-fit:cover; transition:transform .5s ease-out }
+    .still::after { content:""; position:absolute; inset:0; border:1px solid var(--line); pointer-events:none }
+    .runtime { position:absolute; bottom:1rem; right:1.2rem; padding:.24rem .55rem; background:#020912dc; color:var(--white); letter-spacing:.07em }
+    .feature .kicker { color:var(--ice) }
+    .feature .kicker::before { content:""; width:1.8rem; border-top:2px solid }
+    .feature h2 { margin:.24em 0 .22em -.04em; font:900 clamp(2.15rem,4.4vw,4.85rem)/1 "Arial Black",Arial,sans-serif; letter-spacing:-.045em; text-transform:uppercase }
+    .feature p { color:#c2d2dc; font-size:clamp(1rem,1.26vw,1.28rem); max-width:34ch; text-wrap:balance }
+    .feature .button { margin-top:1.5rem; background:linear-gradient(110deg,#c1f6fb,#84cedd); border-color:#defcff #ace7ee #458494; color:#061d25 }
+    .feature:hover .button { filter:brightness(1.12) }
+    .opening .mast { min-height:64px }
+    .opening .mast .label { color:var(--ice) }
+    @media (prefers-reduced-motion:no-preference) {
+      .feature:is(:hover,:focus-visible) img { transform:scale(1.035) }
+    }
+    @media (min-width:801px) and (max-width:960px) {
+      .feature .kicker { font-size:.69rem; letter-spacing:.08em }
+      .feature .kicker::before { width:1rem }
+    }
+    @media (max-width:800px) {
+      .feature { grid-template-columns:minmax(0,1fr); gap:1.55rem; padding:2rem 0 2.5rem }
+      .feature h2 { font-size:clamp(2rem,10vw,3.8rem) }
+      .feature .button { margin-top:1.1rem }
+      .runtime { bottom:.65rem; right:.9rem }
+    }
     .invite {
       margin:0 var(--side); border-top:1px solid var(--line); position:relative;
       display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); gap:3.5rem 8vw;
@@ -152,7 +183,7 @@
       .button { min-height:55px; padding:.9rem 1.22rem; gap:.65rem; font-size:1rem }
       .direct { font-size:.88rem; gap:.34rem }
       .projection { margin:0 calc(-1 * var(--side)) 1rem; width:auto; min-width:0 }
-      .media-links,#problem { margin-inline:var(--side) }
+      .media-links,.projection [role=status] { margin-inline:var(--side) }
       .media-links { justify-content:space-between; column-gap:1rem }
       .media-links strong { display:none }
       .invite { grid-template-columns:minmax(0,1fr); gap:1.55rem; padding-top:2rem }
@@ -249,6 +280,43 @@
       </div>
     </section>
 
+    <section class="opening" id="radio-check" aria-label="Radio Check · Mission 1 opening">
+      <a class="feature" id="watch-intro" href="film/radio-check.mp4" aria-controls="intro-viewer">
+        <div class="still">
+          <img src="film/radio-check.jpg" width="1600" height="900" alt="Petrel pulling away from the station above a planet">
+          <span class="runtime label">06:22</span>
+        </div>
+        <div>
+          <div class="kicker label">Mission 1 · Opening cinematic</div>
+          <h2>Radio Check</h2>
+          <p>Petrel clears the station.<br>Her next check-in never comes.</p>
+          <span class="button">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 1 19 10 4 19Z"/></svg>
+            Watch intro
+          </span>
+        </div>
+      </a>
+      <div id="intro-viewer" hidden>
+        <div class="mast">
+          <h2 class="label"><span class="desktop">Mission 1 · </span>Radio Check</h2>
+          <button class="link" id="close-intro" type="button">Close film
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m3 3 14 14M3 17 17 3"/></svg>
+          </button>
+        </div>
+        <div class="projection">
+          <video id="intro" controls playsinline preload="none" poster="film/radio-check.jpg"
+                 src="film/radio-check.mp4" aria-label="Scrap Artist · Mission 1 · Radio Check">
+            <a href="film/radio-check.mp4">Watch Radio Check as an MP4</a>
+          </video>
+          <p id="intro-problem" role="status"></p>
+          <div class="media-links">
+            <strong class="label">06:22 · 720p · On-screen dialogue</strong>
+            <a href="film/radio-check.mp4">Open MP4 directly</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="invite" id="playtest" aria-labelledby="invite-title">
       <div>
         <div class="label">Windows x64 · By invitation</div>
@@ -266,33 +334,49 @@
   </main>
   <script>
     const byId = id => document.getElementById(id);
-    const hero = byId('film'), viewer = byId('viewer'), teaser = byId('teaser');
-    const watch = byId('watch'), closeFilm = byId('close'), problem = byId('problem');
-    function showPlayer(open) {
-      hero.classList.toggle('playing', open);
-      byId('join').hidden = byId('cover').hidden = open;
-      closeFilm.hidden = viewer.hidden = !open;
-      problem.textContent = '';
-      if (!open) teaser.pause();
-      (open ? closeFilm : watch).focus({preventScroll:true});
-      hero.scrollIntoView({block:'start'});
+    let closeActive;
+    function setupFilm(section, cover, watch, viewer, close, extraLink) {
+      const video = viewer.querySelector('video');
+      const problem = viewer.querySelector('[role=status]');
+      function display(open) {
+        section.classList.toggle('playing', open);
+        cover.hidden = open;
+        if (extraLink) extraLink.hidden = open;
+        close.hidden = viewer.hidden = !open;
+        problem.textContent = '';
+      }
+      function focusFilm(control) {
+        control.focus({preventScroll:true});
+        section.scrollIntoView({block:'start'});
+      }
+      function hide(restoreFocus = true) {
+        video.pause();
+        display(false);
+        closeActive = null;
+        if (restoreFocus) focusFilm(watch);
+      }
+      function fallback() {
+        if (!viewer.hidden) problem.textContent = 'Select Play on the video, or open the MP4 directly.';
+      }
+      watch.addEventListener('click', event => {
+        if (event.metaKey || event.ctrlKey || event.altKey || event.shiftKey || !video.canPlayType('video/mp4')) return;
+        event.preventDefault();
+        if (closeActive) closeActive(false);
+        display(true);
+        closeActive = hide;
+        focusFilm(close);
+        if (video.ended) video.currentTime = 0;
+        video.play().catch(fallback);
+      });
+      close.addEventListener('click', () => hide());
+      video.addEventListener('error', fallback);
+      video.addEventListener('playing', () => { problem.textContent = ''; });
     }
-    function fallback() {
-      if (!viewer.hidden) problem.textContent = 'Select Play on the video, or open the MP4 directly.';
-    }
-    watch.addEventListener('click', event => {
-      if (event.metaKey || event.ctrlKey || event.altKey || event.shiftKey || !teaser.canPlayType('video/mp4')) return;
-      event.preventDefault();
-      showPlayer(true);
-      if (teaser.ended) teaser.currentTime = 0;
-      teaser.play().catch(fallback);
-    });
-    closeFilm.addEventListener('click', () => showPlayer(false));
+    setupFilm(byId('film'), byId('cover'), byId('watch'), byId('viewer'), byId('close'), byId('join'));
+    setupFilm(byId('radio-check'), byId('watch-intro'), byId('watch-intro'), byId('intro-viewer'), byId('close-intro'));
     document.addEventListener('keydown', event => {
-      if (event.key === 'Escape' && !viewer.hidden && !document.fullscreenElement) showPlayer(false);
+      if (event.key === 'Escape' && closeActive && !document.fullscreenElement) closeActive();
     });
-    teaser.addEventListener('error', fallback);
-    teaser.addEventListener('playing', () => { problem.textContent = ''; });
   </script>
 </body>
 </html>
